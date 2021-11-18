@@ -7,4 +7,5 @@ The best feature of Prism is that it transparently merges Parquet files.
 By this feature, query time becomes x3-x5 faster compared to unmerged Parquet.
 
 ## Documents
-- [Prism Metadata Tables](MetadataTables)
+- [Prism Architecture (Japanese)](Architecture)
+- [Prism Metadata Tables (Japanese)](MetadataTables)
